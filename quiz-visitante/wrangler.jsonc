@@ -1,6 +1,8 @@
 {
   "name": "bibliotecai-quiz",
+  "main": "worker.js",
   "compatibility_date": "2026-11-26",
-  "assets": { "directory": "." },
+  "assets": { "directory": ".", "binding": "ASSETS", "run_worker_first": ["/api/ranking"] },
+  "d1_databases": [{ "binding": "RANKING", "database_name": "bibliotecai-quiz-ranking", "database_id": "79a21b6e-f705-40e4-aad3-835632e5426b" }],
   "routes": [{ "pattern": "quiz.bibliotecai.com.br/*", "zone_name": "bibliotecai.com.br" }]
 }
