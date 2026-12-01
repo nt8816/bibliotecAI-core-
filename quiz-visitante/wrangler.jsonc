@@ -1,0 +1,6 @@
+{
+  "name": "bibliotecai-quiz",
+  "compatibility_date": "2026-11-26",
+  "assets": { "directory": "." },
+  "routes": [{ "pattern": "quiz.bibliotecai.com.br/*", "zone_name": "bibliotecai.com.br" }]
+}
